@@ -42,3 +42,7 @@ if __name__ == "__main__":
     sug_list = generate_review_suggestions(pr_content)
     for item in sug_list:
         print("-", item)
+
+# 新增评审日志打印
+import time
+print(f"AI评审启动时间: {time.strftime('%Y-%m-%d %H:%M:%S')}")
